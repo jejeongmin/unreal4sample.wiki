@@ -1,1 +1,0 @@
-game programmer since 2000
