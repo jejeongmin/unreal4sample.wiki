@@ -13,6 +13,6 @@ CameraDirector 는 화면에 렌더링되지는 않지만,
 월드 상에 배치되어야 CameraDirector 의 속성 편집을 통해 원하는 기능을
 활용할 수 있기 때문에 Actor 를 상속 받는다.
 
-##HowTo_PlayerCamera
+## HowTo_PlayerCamera
 Pawn 에 Camera 가 Attach 된 SpringArm 을 붙여서 조작하는 예제.
 Input 을 통한 Pawn 이동, Camera Yaw, Pitch 회전, ZoomIn/Out 구현
