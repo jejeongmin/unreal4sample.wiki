@@ -18,3 +18,8 @@ CameraDirector 는 화면에 렌더링되지는 않지만,
 Pawn 에 Camera 가 Attach 된 SpringArm 을 붙여서 조작하는 예제.
 
 Input 을 통한 Pawn 이동, Camera Yaw, Pitch 회전, ZoomIn/Out 구현
+
+## HowTo_PlayerCamera2
+Pawn 에 Camera 가 Attach 된 SpringArm 을 붙여서 조작하는 예제.
+
+Input 을 통한 Pawn 이동, Pawn 에 부착된 StaticMesh 의 확대/축소 (Scale)기능 구현
