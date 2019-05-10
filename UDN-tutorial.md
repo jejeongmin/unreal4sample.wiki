@@ -48,3 +48,12 @@ UserWidget 을 블루프린트 함수 호출로 변경할 수 있는 GameMode �
 Slate 를 이용한 GameMenu 클래스 구현
 
 블루프린트 호출을 통해 Button Click, Input Validator 구현
+
+## HowTo_VTE
+
+타이머로 카운트다운 출력을 하고 종료되면 폭발 효과를 보여주는 예제
+
+- 카운트다운을 위한 타이머 처리 구현
+- 화면에 텍스트를 출력하는 기능 구현
+- 위의 카운트 다운 객체를 상속받은 블루프린트 클래스에서 c++ 의 NativeEvent를 블루 프린트 이벤트로 받아 폭발 효과를 구현
+
