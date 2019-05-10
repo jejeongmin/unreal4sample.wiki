@@ -36,3 +36,15 @@ Particle 효과 on / off 구현했다.
 PawnMovementComponent 를 재정의해 물체에 부딪히면 부드럽게 지나가도록 처리했다.
 
 Default Pawn Movement 에서 지원하지는 않는 중력 적용을 간단히 구현했다.
+
+## HowTo_UMG
+
+PlayerController 에서 UI 입력을 위한 입력 모드로 변경 구현
+
+UserWidget 을 블루프린트 함수 호출로 변경할 수 있는 GameMode 객체를 c++ 로 구현
+
+위의 GameMode 를 블루프린트 클래스로 다시 재상속 받은 객체 구현
+
+Slate 를 이용한 GameMenu 클래스 구현
+
+블루프린트 호출을 통해 Button Click, Input Validator 구현
