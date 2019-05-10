@@ -23,3 +23,16 @@ Input 을 통한 Pawn 이동, Camera Yaw, Pitch 회전, ZoomIn/Out 구현
 Pawn 에 Camera 가 Attach 된 SpringArm 을 붙여서 조작하는 예제.
 
 Input 을 통한 Pawn 이동, Pawn 에 부착된 StaticMesh 의 확대/축소 (Scale)기능 구현
+
+## HowTo_Components
+Pawn Movement Component 를 이용해 Pawn 이동을 처리하는 예제
+
+Pawn 에 Camera 가 Attach 된 SpringArm 을 붙여서 조작하는 기능을 주석을 통해 자세히 설명했다.
+
+StaticMeshComponent, Particle 등을 editor 가 아닌, 코드 상에서 직접 Attach 했다.
+
+Particle 효과 on / off 구현했다.
+
+PawnMovementComponent 를 재정의해 물체에 부딪히면 부드럽게 지나가도록 처리했다.
+
+Default Pawn Movement 에서 지원하지는 않는 중력 적용을 간단히 구현했다.
