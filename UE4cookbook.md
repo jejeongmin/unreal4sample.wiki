@@ -1,1 +1,6 @@
 `unreal engine version 4.19`
+
+## Chapter02
+
+- NewObject 를 통한 UObject 객체 생성
+- 레벨에 배치된 BP_Warrior 객체의 블루프린트 함수 구현을 통한 이름 출력
