@@ -39,3 +39,7 @@
 - PostEditChangeProperty 사용 예시
 - SweepSingleByChannel 을 이용한 line tracing 예시
 - King 이 죽으면, 주변의 Peasants 들이 도망가는 예시
+
+## Chapter09
+- Slate 를 이용한 다양한 HUD 구현
+- CSS 컨셉의 StyleSheet 기능 구현
