@@ -31,3 +31,11 @@
   - UInterface 구현
   - RandomMovemetComponent 구현
   - OrbitingMovemetComponent 구현
+
+## Chapter08
+- editor moudule 개발
+- UENUM 사용 예시
+- Sliding Door 구현
+- PostEditChangeProperty 사용 예시
+- SweepSingleByChannel 을 이용한 line tracing 예시
+- King 이 죽으면, 주변의 Peasants 들이 도망가는 예시
