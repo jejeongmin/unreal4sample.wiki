@@ -32,5 +32,6 @@
 - Listen Server 기반의 멀티 플레이 구현
 - GameState / PlayerState 리플레케이션 구현
 - Spawn point 구현
+- hit line 표시 ( 디버깅용 )
 
 ![network shooting screenshot](https://postfiles.pstatic.net/MjAxOTA1MTRfMjM4/MDAxNTU3ODM4NDY5ODk4.JehwdwT2UfNbuIcYqsEKWNS53cs3HGJt81mZPFvG1-Eg.A01Bx9pepqUZ7v2D84xckvlS2SLZxXdKofD_Jfn_WcIg.PNG.jjmyann123/NS.png?type=w773)
