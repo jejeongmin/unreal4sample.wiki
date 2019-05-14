@@ -15,9 +15,15 @@
 ![Barrel Hopper screenshot](https://postfiles.pstatic.net/MjAxOTA1MTRfNTAg/MDAxNTU3ODI1MDExMDcw.IXwVl6iLOnwwVlLNYmlxlHVluuRqv1piOr8NQwOYn2wg.oUCkiKFQ_X2jCeK8mx0d37hC1ohj7mJbzM9soW1pnCgg.PNG.jjmyann123/BarrelHopper.png?type=w773)
 
 ## BountyDash
-
 - 템플런과 유사한 러닝 게임 모작
 - Unreal Plugin 기능을 활용한 PowerUp 구현
 - 캐릭터를 제 위치에 두고 배경 이동
 
 ![BountyDash screenshot](https://postfiles.pstatic.net/MjAxOTA1MTRfMjMy/MDAxNTU3ODI5NTgzMDg0.2Bv8osfRki07TFvL0H_lG21vD31SlE4M78qO-z_9UGsg.kN6c-0Xv7GO3egsWePaTpAABVqV36-7C0gaFnseGDHQg.PNG.jjmyann123/BountyDash.png?type=w773)
+
+## BossMode
+- FPS 보스전 모작
+- Sphere 에 다양한 Material 적용을 통해 Boss 외형 구현
+- AI Behavior tree 를 활용한 AI 구현
+
+![BossMode screenshot](https://postfiles.pstatic.net/MjAxOTA1MTRfNDcg/MDAxNTU3ODMwNTg4Nzk5.Mvf8MuBRy5F1iLav-b6cqRGglmXYyLS59CFQLxTFCM8g.K0W7n3_eItiGMqS5Tbm-FI30TZI_P6zcvSjRIpoE91Yg.PNG.jjmyann123/BossMode.png?type=w773)
