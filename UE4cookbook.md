@@ -47,3 +47,11 @@
 - Material 에디터 사용법
 - 낙엽 연출을 위한 Vertex Shader 사용 예시
 - 물 표현을 위한 Pixel Shader 사용 예시(에셋 리소스가 없음)
+
+## Chapter12
+
+회전을 위한 서로 다른 3가지 방법 구현
+
+- Quaterniono 회전
+- Ratator 회전
+- Matrix 를 이용한 회전
