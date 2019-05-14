@@ -11,4 +11,5 @@
 ## Barrel_Hopper
 - 동키콩 컨트리를 간단히 모작한 횡스크롤 액션 게임
 - blueprint 구현
-![Barrel Hopper screenshot](https://blog.naver.com/PostView.nhn?blogId=jjmyann123&Redirect=View&logNo=221537459457&categoryNo=4&isAfterWrite=true&isMrblogPost=false&isHappyBeanLeverage=true&contentLength=2760#)
+
+![Barrel Hopper screenshot](https://postfiles.pstatic.net/MjAxOTA1MTRfNTAg/MDAxNTU3ODI1MDExMDcw.IXwVl6iLOnwwVlLNYmlxlHVluuRqv1piOr8NQwOYn2wg.oUCkiKFQ_X2jCeK8mx0d37hC1ohj7mJbzM9soW1pnCgg.PNG.jjmyann123/BarrelHopper.png?type=w773)
