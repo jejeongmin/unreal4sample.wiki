@@ -13,3 +13,11 @@
 - blueprint 구현
 
 ![Barrel Hopper screenshot](https://postfiles.pstatic.net/MjAxOTA1MTRfNTAg/MDAxNTU3ODI1MDExMDcw.IXwVl6iLOnwwVlLNYmlxlHVluuRqv1piOr8NQwOYn2wg.oUCkiKFQ_X2jCeK8mx0d37hC1ohj7mJbzM9soW1pnCgg.PNG.jjmyann123/BarrelHopper.png?type=w773)
+
+## BountyDash
+
+- 템플런과 유사한 러닝 게임 모작
+- Unreal Plugin 기능을 활용한 PowerUp 구현
+- 캐릭터를 제 위치에 두고 배경 이동
+
+![BountyDash screenshot](https://postfiles.pstatic.net/MjAxOTA1MTRfMjMy/MDAxNTU3ODI5NTgzMDg0.2Bv8osfRki07TFvL0H_lG21vD31SlE4M78qO-z_9UGsg.kN6c-0Xv7GO3egsWePaTpAABVqV36-7C0gaFnseGDHQg.PNG.jjmyann123/BountyDash.png?type=w773)
