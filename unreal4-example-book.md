@@ -27,3 +27,10 @@
 - AI Behavior tree 를 활용한 AI 구현
 
 ![BossMode screenshot](https://postfiles.pstatic.net/MjAxOTA1MTRfNDcg/MDAxNTU3ODMwNTg4Nzk5.Mvf8MuBRy5F1iLav-b6cqRGglmXYyLS59CFQLxTFCM8g.K0W7n3_eItiGMqS5Tbm-FI30TZI_P6zcvSjRIpoE91Yg.PNG.jjmyann123/BossMode.png?type=w773)
+
+## NS
+- Listen Server 기반의 멀티 플레이 구현
+- GameState / PlayerState 리플레케이션 구현
+- Spawn point 구현
+
+![network shooting screenshot](https://postfiles.pstatic.net/MjAxOTA1MTRfMjM4/MDAxNTU3ODM4NDY5ODk4.JehwdwT2UfNbuIcYqsEKWNS53cs3HGJt81mZPFvG1-Eg.A01Bx9pepqUZ7v2D84xckvlS2SLZxXdKofD_Jfn_WcIg.PNG.jjmyann123/NS.png?type=w773)
