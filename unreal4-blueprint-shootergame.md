@@ -1,5 +1,7 @@
 `unreal engine version 4.21`
 
+![](https://postfiles.pstatic.net/MjAxOTA1MTZfNzAg/MDAxNTU3OTMzODIwMzYz.1V36Kx4R1Z99Rh7ypqJhw_4bsLa0AU0E2CcD2EFUUbsg.Ost0D741D9S5MO6NsXq1Tk7mxats9-YEiV9QwTQuQRYg.PNG.jjmyann123/BlueprintScripting.png?type=w773)
+
 ## AmmoPickup
 - 장탄수 증가
 - 사운드 효과
