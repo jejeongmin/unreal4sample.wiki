@@ -13,3 +13,5 @@
 - 캐릭터 선택화면 구현
 - 데이터테이블 에셋을 이용한 테이블 관리
 - 디버깅용 공격 판정 실린더 출력 기능
+
+![Arena Battle screenshot](https://postfiles.pstatic.net/MjAxOTA1MTVfMTgx/MDAxNTU3OTEzMjUyODky.Eb0MbyWlPUS5dOfNb3K7LUJlt0z1UwFqwEOTm9TRGuog.YogtAVmYDXCDEJWZRolRwX4nXc4X-h11lhuEongBPTcg.PNG.jjmyann123/ArenaBattle.png?type=w773)
