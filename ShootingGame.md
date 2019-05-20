@@ -23,9 +23,7 @@ UDN 에서 제공하는 FPS 데모 게임
   - 총탄
   - 회복아이템
 - 레벨
-  - 레벨 블루프린트 분석
-  - 레벨 구성 분석
-  - 원경 분석
+  - 레벨 구성(brush, static mesh, ambient sound, lights, a lot of volumes)
 - HUD
   - 플레이 타임
   - Kills
