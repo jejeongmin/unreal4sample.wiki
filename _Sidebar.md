@@ -7,5 +7,5 @@
 * [unreal4-blueprint-shootergame](https://github.com/jejeongmin/unreal4sample/wiki/unreal4-blueprint-shootergame)
 * [unreal4-example-book](https://github.com/jejeongmin/unreal4sample/wiki/unreal4-example-book)
 * udemy
-  * [Movable camera test](https://github.com/jejeongmin/unreal4sample/wiki/udemy/movablecamera)
+  * [Movable camera test](https://github.com/jejeongmin/unreal4sample/wiki/udemy-movablecamera)
   * [언리얼 C++ 멀티플레이어 마스터 : 중급 게임 개발](https://github.com/jejeongmin/unreal4sample/wiki/udemy/best-unreal-c/)
