@@ -18,4 +18,7 @@ https://github.com/github/gitignore/blob/main/UnrealEngine.gitignore
 
 * 콘솔창에서 [Ctrl + Shift + F] 를 누르면, 찾기 탐색창이 뜬다.  몰랐네.
 
-* >[언리얼 에디터 실행 파일 경로] [언리얼 프로젝트 파일 경로] [맵경로|IP] -[game|server] [-log]
+* 언리얼 실행 방법
+> [언리얼 에디터 실행 파일 경로] [언리얼 프로젝트 파일 경로] [맵경로|IP] -[game|server] [-log]
+> [맵경로|IP] 는 없어도 된다.
+> 맵경로는 /Game/ 을 root 로 하는 경로를 가진다.
