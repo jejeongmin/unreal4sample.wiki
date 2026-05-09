@@ -11,3 +11,11 @@ https://github.com/github/gitignore/blob/main/UnrealEngine.gitignore
 4. 활동적인 수강생이 되는 법
 
 [강의 예제 github 주소](https://github.com/UnrealMultiplayer)
+
+6. 클라이언트-서버 모델
+
+* 탐색기에서 파일을 우클릭한 한 후, '경로 복사'를 누르면 해당 파일의 절대경로가 클립보드로 복사된다. 몰랐네.
+
+* 콘솔창에서 [Ctrl + Shift + F] 를 누르면, 찾기 탐색창이 뜬다.  몰랐네.
+
+* >[언리얼 에디터 실행 파일 경로] [언리얼 프로젝트 파일 경로] [맵경로|IP] -[game|server] [-log]
