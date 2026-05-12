@@ -21,3 +21,7 @@ https://github.com/github/gitignore/blob/main/UnrealEngine.gitignore
   * [맵경로|IP] 는 없어도 된다.
   * 맵경로는 /Game/ 을 root 로 하는 경로를 가진다.
 
+### 9. 권한 및 복제
+
+* 언리얼에서는 Moving 하는 Actor 에 Pawn 이 탑승하면, 해당 Actor 가 Authority 가 없더라도 Moving Actor 에 움직임에 의해 Pawn 이 이동하는 것처럼 보인다.
+* 그리고 Moving Actor 에서 떨어지는 순간, 서버 기준으로 Pawn 의 위치가 즉시 동기화 된다.
