@@ -30,3 +30,9 @@ https://github.com/github/gitignore/blob/main/UnrealEngine.gitignore
 
 * Pawn 의 CharacterMovement Component - Jump/Falling 에서 점프와 관련된 게임성을 밸런싱
 * 게임 밸런스 측면에서 MovePlatform 만 배치하면 피로도가 높고, 중간에 쉬어갈 수 있는 안정적인 고정 플랫폼도 있어야 한다.
+
+### 13. 인터넷으로 플레이하기
+
+* [VPN 가상 네트워크 구성 - Hamachi 프로그램 안](https://www.vpn.net/)
+* 위 프로그램을 설치하면 WAN 너머로 가상으로 LAN 을 구성할 수 있음
+
