@@ -25,3 +25,8 @@ https://github.com/github/gitignore/blob/main/UnrealEngine.gitignore
 
 * 언리얼에서는 Moving 하는 Actor 에 Pawn 이 탑승하면, 해당 Actor 가 Authority 가 없더라도 Moving Actor 에 움직임에 의해 Pawn 이 이동하는 것처럼 보인다.
 * 그리고 Moving Actor 에서 떨어지는 순간, 서버 기준으로 Pawn 의 위치가 즉시 동기화 된다.
+
+### 12. 간단한 퍼즐 설정하기
+
+* Pawn 의 CharacterMovement Component - Jump/Falling 에서 점프와 관련된 게임성을 밸런싱
+* 게임 밸런스 측면에서 MovePlatform 만 배치하면 피로도가 높고, 중간에 쉬어갈 수 있는 안정적인 고정 플랫폼도 있어야 한다.
