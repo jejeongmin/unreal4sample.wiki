@@ -36,3 +36,8 @@ https://github.com/github/gitignore/blob/main/UnrealEngine.gitignore
 * [VPN 가상 네트워크 구성 - Hamachi 프로그램 안](https://www.vpn.net/)
 * 위 프로그램을 설치하면 WAN 너머로 가상으로 LAN 을 구성할 수 있음
 
+### 17. GameInstance를 사용할 때
+
+GameInstance 의 Init 함수는 에디터 view 상에서는 실행되지 않고, standalone 으로 실행해야 호출된다.
+
+> "C:\Program Files\Epic Games\UE_5.5\Engine\Binaries\Win64\UnrealEditor.exe" "D:\projects\unreal_sample\Unreal5Project\PuzzlePlatforms\PuzzlePlatforms.uproject" -game -log -windowed -ResX=640 -ResY=480
