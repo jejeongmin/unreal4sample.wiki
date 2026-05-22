@@ -52,6 +52,12 @@ UPROPERTY(Exec) 를 추가할 수 있는 Class
 * Game Modes
 * Game Instances
 
+### 19. ServerTravel로 서버 호스팅하기
+
+다수의 PlayerController 가 연결되어 있는 상태에서 서버가 ServerTravel 을 하면
+
+연결되어 있는 클라이언트들도 함께 레벨 이동한다.
+
 ### 21. Itch.io에서 게임 공유하기
 
 [인디게임을 배포할 수 있는 사이트](https://itch.io/)
