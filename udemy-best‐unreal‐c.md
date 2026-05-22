@@ -40,7 +40,7 @@ https://github.com/github/gitignore/blob/main/UnrealEngine.gitignore
 
 GameInstance 의 Init 함수는 에디터 view 상에서는 실행되지 않고, standalone 으로 실행해야 호출된다.
 
-> "C:\Program Files\Epic Games\UE_5.5\Engine\Binaries\Win64\UnrealEditor.exe" "D:\projects\unreal_sample\Unreal5Project\PuzzlePlatforms\PuzzlePlatforms.uproject" -game -log -windowed -ResX=640 -ResY=480
+> "C:\Program Files\Epic Games\UE_5.5\Engine\Binaries\Win64\UnrealEditor.exe" "D:\projects\unreal_sample\Unreal5Project\PuzzlePlatforms\PuzzlePlatforms.uproject" -game -log -windowed -ResX=1280 -ResY=720
 
 ### 18. Exec을 사용한 콘솔 명령
 
