@@ -66,3 +66,11 @@ UPROPERTY(Exec) 를 추가할 수 있는 Class
 
 게임 아이디어를 찾아볼 때도 참고가 될 것 같다.
 
+### 31. 커스텀 버튼 및 폰트
+
+[Style 있는 UMG](https://dev.epicgames.com/documentation/unreal-engine/umg-styling-in-unreal-engine?application_version=5.6)
+
+Round-Rect 와 같은 이미지 형식을 가진 Button 의 경우, 각 사변 귀퉁이는 전체 버튼이 resize 되더라도 원래 이미지를 유지하고 있어야
+해상도 문제나 이미지의 열화 표시를 겪지 않는다. 혹은 기울여진 UI 표시라던가 여러가지 옵션에 대한 설명을 제공하므로
+나중에 필요할 때 찾아쓸 수 있다.
+
