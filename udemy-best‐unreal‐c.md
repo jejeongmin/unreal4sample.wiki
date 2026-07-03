@@ -74,3 +74,9 @@ Round-Rect 와 같은 이미지 형식을 가진 Button 의 경우, 각 사변 �
 해상도 문제나 이미지의 열화 표시를 겪지 않는다. 혹은 기울여진 UI 표시라던가 여러가지 옵션에 대한 설명을 제공하므로
 나중에 필요할 때 찾아쓸 수 있다.
 
+### 63. Steam OSS 활성화 하기
+
+Tilt key 로부터 Log Category 활성화 하기
+>Log LogOnline VeryVerbose
+
+OnlineSubsystemSteam 을 활성화 하려면, 컴퓨터에 Steam App 도 실행 중이어야 한다.
