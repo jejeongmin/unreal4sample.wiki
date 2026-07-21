@@ -83,11 +83,25 @@ OnlineSubsystemSteam 을 활성화 하려면, 컴퓨터에 Steam App 도 실행 
 
 ### 92. 지연 및 패킷 손실 시뮬레이션
 
-^ 상황 ^ 명령 ^
-| 50ms Ping | NetEmulation.PktLag 50 |
-| 100ms Ping | NetEmulation.PktLag 100 |
-| 200ms Ping | NetEmulation.PktLag 200 |
-| 100ms + Jitter | NetEmulation.PktLag 100NetEmulation.PktJitter 20 |
-| 100ms + 2% Loss | NetEmulation.PktLag 100NetEmulation.PktLoss 2 |
-| 200ms + 5% Loss | NetEmulation.PktLag 200NetEmulation.PktLoss 5 |
-| 모두 해제 | NetEmulation.Off |
+## FPS 게임에서 자주 사용하는 네트워크 테스트 조합
+
+| 테스트 환경 | 콘솔 명령 |
+|--------------|-----------|
+| **50ms Ping** | `NetEmulation.PktLag 50` |
+| **100ms Ping** | `NetEmulation.PktLag 100` |
+| **200ms Ping** | `NetEmulation.PktLag 200` |
+| **100ms Ping + Jitter** | `NetEmulation.PktLag 100`<br>`NetEmulation.PktJitter 20` |
+| **100ms Ping + 2% Packet Loss** | `NetEmulation.PktLag 100`<br>`NetEmulation.PktLoss 2` |
+| **200ms Ping + 5% Packet Loss** | `NetEmulation.PktLag 200`<br>`NetEmulation.PktLoss 5` |
+| **80~150ms 랜덤 Ping** | `NetEmulation.PktLagMin 80`<br>`NetEmulation.PktLagMax 150` |
+| **100ms ±30ms Jitter(Variance)** | `NetEmulation.PktLag 100`<br>`NetEmulation.PktLagVariance 30` |
+| **네트워크 에뮬레이션 해제** | `NetEmulation.Off` |
+
+## 참고
+
+- `PktLag` : 고정 지연(ms)을 추가합니다.
+- `PktLagVariance` : `PktLag`를 기준으로 ±값만큼 랜덤 지연을 추가합니다.
+- `PktLagMin` / `PktLagMax` : 최소/최대 지연 범위를 지정합니다.
+- `PktJitter` : 패킷마다 추가적인 지연 변동(Jitter)을 발생시킵니다.
+- `PktLoss` : 지정한 비율(%)만큼 패킷을 손실시킵니다.
+- `NetEmulation.Off` : 모든 네트워크 에뮬레이션을 비활성화합니다.
