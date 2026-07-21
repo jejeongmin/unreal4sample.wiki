@@ -80,3 +80,24 @@ Tilt key 로부터 Log Category 활성화 하기
 >Log LogOnline VeryVerbose
 
 OnlineSubsystemSteam 을 활성화 하려면, 컴퓨터에 Steam App 도 실행 중이어야 한다.
+
+### 92. 지연 및 패킷 손실 시뮬레이션
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+상황 | 명령
+-- | --
+50ms Ping | NetEmulation.PktLag 50
+100ms Ping | NetEmulation.PktLag 100
+200ms Ping | NetEmulation.PktLag 200
+100ms + Jitter | NetEmulation.PktLag 100NetEmulation.PktJitter 20
+100ms + 2% Loss | NetEmulation.PktLag 100NetEmulation.PktLoss 2
+200ms + 5% Loss | NetEmulation.PktLag 200NetEmulation.PktLoss 5
+모두 해제 | NetEmulation.Off
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+NetEmulation.PktLag 100
