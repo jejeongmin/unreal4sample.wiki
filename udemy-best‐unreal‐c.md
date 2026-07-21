@@ -83,7 +83,7 @@ OnlineSubsystemSteam 을 활성화 하려면, 컴퓨터에 Steam App 도 실행 
 
 ### 92. 지연 및 패킷 손실 시뮬레이션
 
-## FPS 게임에서 자주 사용하는 네트워크 테스트 조합
+#### FPS 게임에서 자주 사용하는 네트워크 테스트 조합
 
 | 테스트 환경 | 콘솔 명령 |
 |--------------|-----------|
@@ -97,7 +97,7 @@ OnlineSubsystemSteam 을 활성화 하려면, 컴퓨터에 Steam App 도 실행 
 | **100ms ±30ms Jitter(Variance)** | `NetEmulation.PktLag 100`<br>`NetEmulation.PktLagVariance 30` |
 | **네트워크 에뮬레이션 해제** | `NetEmulation.Off` |
 
-## 참고
+#### 참고
 
 - `PktLag` : 고정 지연(ms)을 추가합니다.
 - `PktLagVariance` : `PktLag`를 기준으로 ±값만큼 랜덤 지연을 추가합니다.
