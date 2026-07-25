@@ -105,3 +105,7 @@ OnlineSubsystemSteam 을 활성화 하려면, 컴퓨터에 Steam App 도 실행 
 - `PktJitter` : 패킷마다 추가적인 지연 변동(Jitter)을 발생시킵니다.
 - `PktLoss` : 지정한 비율(%)만큼 패킷을 손실시킵니다.
 - `NetEmulation.Off` : 모든 네트워크 에뮬레이션을 비활성화합니다.
+
+### 99. 서버 타임 VS 로컬 타
+GetWorld()->GetTimeSeconds()를 사용해서 움직임을 비교했습니다. 로컬 타임이 크게 다른 경우 문제가 될 수 있습니다. 
+보다 강력한 접근 방식은 AGameStateBase::GetServerWorldTimeSeconds()로 자동으로 랙을 예측하고 현재 서버 타임을 제공하는 방식을 사용하는 겁니다.
