@@ -106,6 +106,17 @@ OnlineSubsystemSteam 을 활성화 하려면, 컴퓨터에 Steam App 도 실행 
 - `PktLoss` : 지정한 비율(%)만큼 패킷을 손실시킵니다.
 - `NetEmulation.Off` : 모든 네트워크 에뮬레이션을 비활성화합니다.
 
-### 99. 서버 타임 VS 로컬 타
+### 99. 서버 타임 VS 로컬 타임
+
 GetWorld()->GetTimeSeconds()를 사용해서 움직임을 비교했습니다. 로컬 타임이 크게 다른 경우 문제가 될 수 있습니다. 
 보다 강력한 접근 방식은 AGameStateBase::GetServerWorldTimeSeconds()로 자동으로 랙을 예측하고 현재 서버 타임을 제공하는 방식을 사용하는 겁니다.
+
+### 102. 무브먼트 컴포넌트 추출
+
+Blueprint Actor 의 parent native c++ class 를 수정했는데, BP 에 반영되어 있지 않은 경우가 있다.
+
+  1. 그럴 때는 컨텐츠 브라우저로 이동해서
+  2. 해당 블루프린트 에셋을 찾은 후
+  3. 우클릭해서 Context menu 로 들어가
+  4. asset actions > reload 를 적용하면 된다.
+
