@@ -120,3 +120,9 @@ Blueprint Actor 의 parent native c++ class 를 수정했는데, BP 에 반영�
   3. 우클릭해서 Context menu 로 들어가
   4. asset actions > reload 를 적용하면 된다.
 
+### 109. 속도를 위한 FMath::CubicInterp
+
+허밋 3차 스플라인 보간 함수를 적용하면 심하게 떨림.
+서버에서의 이동 시뮬레이션과 구현이 많이 달라서 생기는 문제인가?
+이 강의는 Unreal 4.5 정도에서 작성된 듯 한데, Unreal 5.6 기준으로 이 챕터의 내용만 의도대로 동작하지 않아서
+github GoKart 코드에 적용하지 않았음.
